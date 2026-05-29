@@ -1,0 +1,1 @@
+Conduct a comprehensive statistical analysis of student engagement data from an e-learning platform. Test hypotheses about factors affecting student performance, engagement patterns, and course completion rates. Provide statistical evidence to support data-driven decisions for improving the learning experience.
